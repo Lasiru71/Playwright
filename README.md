@@ -49,7 +49,7 @@ Playwright/
 ## Installation
 
 1. Clone the repository
-git clone https://github.com/your-username/swifttranslator-playwright-tests.git
+git clone https://github.com/Lasiru71/Playwright
 
 
 2. Navigate to the project directory
