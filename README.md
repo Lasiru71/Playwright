@@ -4,7 +4,7 @@
 
 This project focuses on testing the **Pixelssuite Chat Sinhala Translator** to evaluate how accurately it converts **chat-style Singlish into Sinhala**.
 
-The testing is based on **manually identified failure scenarios** recorded in the Excel test case sheet.
+The testing is based on **identified failure scenarios** recorded in the Excel test case sheet.
 
 🔗 Website Tested: https://www.pixelssuite.com/chat-translator
 
@@ -18,10 +18,10 @@ The testing is based on **manually identified failure scenarios** recorded in th
 
 ---
 
-## 🧪 Test Case Details
+## Test Case Details
 
 * Total Test Cases: 35
-* Test Case Type: Mix of Positive and Negative
+* Test Case Type: Mostly Negative (Failure) Test Cases
 * Input Length Categories:
 
   * S (Short)
@@ -57,7 +57,7 @@ Test cases are designed based on Appendix 1 categories such as:
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * Node.js
 * Playwright
@@ -113,14 +113,13 @@ The Excel file contains all test scenarios and follows the assignment format:
 ## Results
 
 * Test results are observed through Playwright execution
-* Pass/Fail status is updated in the Excel sheet manually after execution
+* Pass/Fail status is updated in the Excel sheet after execution
 
 ---
 
 ## Notes
 
-* Some test cases include **positive results** (correct translations)
-* Some test cases include **negative scenarios** (failures)
+* Test cases are mainly focused on identifying system failures
 * Inputs are based on real user typing patterns
 * Minor variations in transliteration are considered during evaluation
 
