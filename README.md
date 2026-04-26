@@ -1,97 +1,127 @@
-# SwiftTranslator Playwright Automation
+# Pixelssuite Chat Translator Playwright Testing
 
-This repository contains automated functional test cases developed using
-Playwright to test the SwiftTranslator (Singlish to Sinhala) web application.
+## Project Overview
 
-The project is created for academic purposes to analyze system behavior,
-translation accuracy, and functional limitations.
+This project focuses on testing the **Pixelssuite Chat Sinhala Translator** to evaluate how accurately it converts **chat-style Singlish into Sinhala**.
 
----
+The testing is based on **manually identified failure scenarios** recorded in the Excel test case sheet.
 
-## Project Scope
-
-- Automate functional test cases for Singlish to Sinhala translation
-- Validate application responses for user inputs
-- Identify functional limitations in sentence-level translation
-- Support Software Testing and ITPM coursework
+🔗 Website Tested: https://www.pixelssuite.com/chat-translator
 
 ---
 
-## Technology Stack
+## Objective
 
-- Node.js
-- Playwright Test Framework
-- JavaScript
+* Identify incorrect transliterations (failures)
+* Validate system behavior using real-world Singlish inputs
+* Automate test execution using Playwright
+
+---
+
+## 🧪 Test Case Details
+
+* Total Test Cases: 35
+* Test Case Type: Mix of Positive and Negative
+* Input Length Categories:
+
+  * S (Short)
+  * M (Medium)
+  * L (Long)
+
+Each test case includes:
+
+* Input (Singlish text)
+* Expected Output (Correct Sinhala)
+* Actual Output (System result)
+* Status (Pass/Fail)
+* Covered Input Type
+* Evidence / Rationale
+
+---
+
+## Singlish Input Types Covered
+
+Test cases are designed based on Appendix 1 categories such as:
+
+* Question forms
+* Command forms
+* Greetings
+* Requests
+* Responses
+* Repeated words
+* Punctuation usage
+* Romanization variants
+* English word insertions
+* Emojis
+* Numbers, currency, dates
+
+---
+
+## 🛠️ Technologies Used
+
+* Node.js
+* Playwright
 
 ---
 
 ## Project Structure
 
+```
 Playwright/
-├── tests/
-│ └── example.spec.js
-├── playwright.config.js
-├── package.json
-├── package-lock.json
-└── README.md
-
-
----
-
-## Prerequisites
-
-- Node.js (version 16 or later)
-- npm
-- Internet connection
+│── tests/
+│    └── translator.spec.js
+│
+│── package.json
+│── playwright.config.js
+│── README.md
+```
 
 ---
 
 ## Installation
 
-1. Clone the repository
 ```bash
-git clone https://github.com/Lasiru71/Playwright
-Navigate to the project directory
-
-cd Playwright
-Install project dependencies
-
 npm install
-Install Playwright browsers
+```
 
+---
+
+## Running Tests
+
+```bash
 npx playwright install
-Running the Tests
-Run all tests (headless mode)
-npx playwright test
-Run tests in headed mode (with browser UI)
 npx playwright test --headed
-Generate HTML test report
-npx playwright test --reporter=html
-View the HTML report
-npx playwright show-report
-Test Coverage
-Positive functional test cases
+```
 
-Singlish to Sinhala translation validation
+---
 
-UI-based output verification
+## Excel Test Case File
 
-Known Limitation
-The SwiftTranslator application does not generate full Sinhala sentence
-translations. Instead, it provides word-level or phrase-based suggestions.
-This limitation is documented as part of the test analysis.
+The Excel file contains all test scenarios and follows the assignment format:
 
-Intended Use
-This project is intended for:
+* TC ID
+* Input Length Type
+* Input
+* Expected Output
+* Actual Output
+* Status
+* Singlish Input Type Covered
+* Evidence / Rationale
 
-Academic software testing assignments
+---
 
-ITPM coursework
+## Results
 
-Learning Playwright automation
+* Test results are observed through Playwright execution
+* Pass/Fail status is updated in the Excel sheet manually after execution
 
-Author
-Lasiru Hemasiri
-BSc (Hons) in Information Technology
-Year 3 – Semester 1
+---
 
+## Notes
+
+* Some test cases include **positive results** (correct translations)
+* Some test cases include **negative scenarios** (failures)
+* Inputs are based on real user typing patterns
+* Minor variations in transliteration are considered during evaluation
+
+---
